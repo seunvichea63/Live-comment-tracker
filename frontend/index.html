@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LiveTrack Dashboard</title>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">LiveTrack<small>SELLER WORKSPACE</small></div>
+    <div class="nav-label">MENU</div>
+    <button class="nav active" data-page="overview"><span>⌂</span>Overview</button>
+    <button class="nav" data-page="live"><span>◉</span>Live Monitor <i id="live-badge">LIVE</i></button>
+    <button class="nav" data-page="comments"><span>☷</span>Comments</button>
+    <button class="nav" data-page="orders"><span>▣</span>Orders</button>
+    <button class="nav" data-page="history"><span>⟲</span>History</button>
+    <button class="nav" data-page="customers"><span>♙</span>Customers</button>
+    <div class="nav-label prefs">PREFERENCES</div>
+    <button class="nav" data-page="settings"><span>⚙</span>Settings</button>
+    <div class="profile"><div class="avatar" id="avatar">SVC</div><div><b id="profile-name">Seun Vichea</b><small>Workspace Admin</small></div></div>
+  </aside>
+  <main class="center">
+    <header class="topbar">
+      <label class="search">⌕ <input id="search" placeholder="Search for comments, orders..."></label>
+      <a id="fb-btn" class="fb-btn" href="/api/facebook/login"></a>
+    </header>
+    <section class="heading">
+      <div><small id="today"></small><h1 id="title">Hello, Admin</h1><p id="subtitle"></p></div>
+      <button class="filter" id="filter-btn" hidden>Filters ☷</button>
+    </section>
+    <section id="content"></section>
+    <footer>© 2026 LiveTrack <span>Made for live commerce</span></footer>
+  </main>
+</div>
+<div id="toasts"></div>
+<script src="/assets/app.js"></script>
+</body>
+</html>
